@@ -1,0 +1,5 @@
+# Mantém o fim de linha certo em cada sistema
+*.py   text eol=lf
+*.md   text eol=lf
+*.sh   text eol=lf
+*.bat  text eol=crlf

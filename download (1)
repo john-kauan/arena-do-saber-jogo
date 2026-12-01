@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Progresso dos alunos (gerado ao jogar)
+progresso.json
+
+# Executável gerado pelo PyInstaller
+build/
+dist/
+PARA_A_ESCOLA/
+*.spec
